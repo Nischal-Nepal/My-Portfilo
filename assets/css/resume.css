@@ -1,7 +1,7 @@
 /* ==========================================================================
    Nischal Nepal — Cybersecurity Resume Stylesheet
    Screen: Deep Obsidian / Cyber Emerald (#00FF88) / Electric Cyan (#22D3EE)
-   Print / PDF: Crisp ink-friendly white sheet with high-contrast typography
+   Print / PDF: Crisp ink-friendly single-page A4 sheet
    ========================================================================== */
 
 :root {
@@ -38,8 +38,9 @@
   --font-body: "Manrope", system-ui, -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  --radius: 14px;
-  --radius-sm: 9px;
+  --radius: 16px;
+  --radius-sm: 10px;
+  --resume-max: 1360px;
 }
 
 :root[data-theme="light"] {
@@ -73,6 +74,10 @@
   --glow-sm: 0 6px 20px rgba(4, 120, 87, 0.1);
 }
 
+@media (min-width: 1680px) {
+  :root { --resume-max: 1480px; }
+}
+
 *, *::before, *::after { box-sizing: border-box; }
 
 html {
@@ -81,9 +86,8 @@ html {
 }
 
 body {
-  min-width: 320px;
   margin: 0;
-  padding: 28px 20px 56px;
+  padding: clamp(12px, 2vw, 28px) clamp(12px, 3vw, 40px) clamp(28px, 4vw, 56px);
   overflow-x: clip;
   background-color: var(--page-bg);
   background-image:
@@ -94,8 +98,8 @@ body {
   background-size: auto, auto, 44px 44px, 44px 44px;
   color: var(--text);
   font-family: var(--font-body);
-  font-size: 13.5px;
-  line-height: 1.58;
+  font-size: clamp(13px, 0.96vw, 14.5px);
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   transition: background-color 0.22s ease, color 0.22s ease;
 }
@@ -117,7 +121,7 @@ button:focus-visible {
   outline-offset: 2px;
 }
 
-h1, h2, h3, p, ul { margin-top: 0; }
+h1, h2, h3, p, ul, ol { margin-top: 0; }
 h1, h2, h3 {
   color: var(--text-strong);
   font-family: var(--font-display);
@@ -138,7 +142,8 @@ h1, h2, h3 {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  max-width: 1020px;
+  width: 100%;
+  max-width: var(--resume-max);
   margin: 0 auto 18px;
 }
 
@@ -151,16 +156,18 @@ h1, h2, h3 {
 
 .toolbar-btn {
   display: inline-flex;
-  min-height: 38px;
+  min-height: 40px;
   align-items: center;
+  justify-content: center;
   gap: 8px;
-  padding: 8px 14px;
+  padding: 8px 15px;
   border: 1px solid var(--border);
   border-radius: 9px;
   background: var(--sheet-bg);
   color: var(--muted);
-  font-size: 12.5px;
+  font-size: 13px;
   font-weight: 600;
+  white-space: nowrap;
   cursor: pointer;
   transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
 }
@@ -191,11 +198,12 @@ h1, h2, h3 {
    ========================================================================== */
 .resume-sheet {
   position: relative;
-  max-width: 1020px;
+  width: 100%;
+  max-width: var(--resume-max);
   margin: 0 auto;
   overflow: hidden;
   border: 1px solid var(--accent-border);
-  border-radius: 18px;
+  border-radius: var(--radius);
   background: var(--sheet-bg);
   box-shadow: var(--shadow), var(--glow-sm);
 }
@@ -208,10 +216,10 @@ h1, h2, h3 {
 /* Header */
 .resume-header {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(260px, auto);
+  grid-template-columns: minmax(0, 1.35fr) minmax(280px, 380px);
   align-items: center;
-  gap: 28px;
-  padding: 34px 38px 28px;
+  gap: clamp(18px, 2.6vw, 34px);
+  padding: clamp(20px, 2.8vw, 36px) clamp(16px, 3.2vw, 44px) clamp(18px, 2.4vw, 30px);
   border-bottom: 1px solid var(--border);
   background:
     radial-gradient(ellipse 46% 90% at 92% 0%, var(--accent-wash), transparent 72%),
@@ -221,13 +229,13 @@ h1, h2, h3 {
 .identity-row {
   display: flex;
   align-items: center;
-  gap: 18px;
+  gap: clamp(12px, 1.5vw, 20px);
 }
 
 .brand-monogram {
   display: grid;
-  width: 54px;
-  height: 54px;
+  width: clamp(42px, 4.2vw, 58px);
+  height: clamp(42px, 4.2vw, 58px);
   flex: 0 0 auto;
   place-items: center;
   border: 1px solid var(--accent-border);
@@ -235,53 +243,55 @@ h1, h2, h3 {
   background: var(--accent-wash);
   color: var(--accent);
   font-family: var(--font-mono);
-  font-size: 18px;
+  font-size: clamp(14px, 1.4vw, 19px);
   font-weight: 700;
   letter-spacing: -0.06em;
   box-shadow: inset 0 0 18px var(--accent-wash);
 }
 
+.identity-text { min-width: 0; }
+
 .identity-text h1 {
   margin: 0 0 6px;
-  font-size: clamp(28px, 3.6vw, 40px);
+  font-size: clamp(21px, 3vw, 42px);
   font-weight: 700;
   letter-spacing: -0.03em;
-  line-height: 1.05;
+  line-height: 1.06;
 }
 
 .subtitle {
   margin: 0;
   color: var(--accent);
   font-family: var(--font-mono);
-  font-size: 12.5px;
+  font-size: clamp(10.8px, 0.98vw, 13.5px);
   font-weight: 500;
   letter-spacing: 0.01em;
 }
 
 .subtitle-sep {
   color: var(--subtle);
-  margin-inline: 5px;
+  margin-inline: 6px;
 }
 
 .header-meta-row {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
-  margin-top: 16px;
+  gap: 8px 10px;
+  margin-top: clamp(12px, 1.4vw, 18px);
 }
 
 .meta-chip {
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  padding: 5px 11px;
+  padding: 5px 12px;
   border: 1px solid var(--border);
   border-radius: 999px;
   background: var(--panel-bg);
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: clamp(10px, 0.8vw, 11.5px);
 }
 
 .meta-chip i { color: var(--accent); font-size: 11px; }
@@ -295,17 +305,17 @@ h1, h2, h3 {
 /* Prominent Clickable Social Links */
 .header-links {
   display: grid;
-  gap: 9px;
-  min-width: 270px;
+  gap: 10px;
+  width: 100%;
 }
 
 .profile-link {
   display: flex;
   align-items: center;
-  gap: 11px;
-  padding: 10px 13px;
+  gap: 12px;
+  padding: 11px 14px;
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: var(--radius-sm);
   background: var(--panel-bg);
   transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
 }
@@ -318,38 +328,39 @@ h1, h2, h3 {
 
 .profile-link-icon {
   display: grid;
-  width: 30px;
-  height: 30px;
+  width: 34px;
+  height: 34px;
   flex: 0 0 auto;
   place-items: center;
   border: 1px solid var(--accent-border);
-  border-radius: 8px;
+  border-radius: 9px;
   background: var(--accent-wash);
   color: var(--accent);
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .profile-link-text { min-width: 0; }
 .profile-link-text strong {
   display: block;
   color: var(--text-strong);
-  font-size: 12px;
+  font-size: 12.5px;
   font-weight: 700;
   line-height: 1.25;
 }
 .profile-link-text span {
   display: block;
-  margin-top: 1px;
+  margin-top: 2px;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 10.5px;
   overflow-wrap: anywhere;
 }
 
 .profile-link-arrow {
   margin-left: auto;
   color: var(--subtle);
-  font-size: 10px;
+  font-size: 11px;
+  flex-shrink: 0;
   transition: color 0.18s ease, transform 0.18s ease;
 }
 
@@ -363,33 +374,31 @@ h1, h2, h3 {
    ========================================================================== */
 .resume-body {
   display: grid;
-  grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.98fr);
-  gap: 32px;
-  padding: 30px 38px 34px;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+  gap: clamp(24px, 3vw, 44px);
+  padding: clamp(20px, 2.6vw, 34px) clamp(16px, 3.2vw, 44px) clamp(24px, 3vw, 38px);
 }
 
 .col-main,
 .col-side {
   display: flex;
   flex-direction: column;
-  gap: 28px;
+  gap: clamp(22px, 2.4vw, 30px);
   min-width: 0;
 }
 
 /* Section Headers */
-.resume-section {
-  min-width: 0;
-}
+.resume-section { min-width: 0; }
 
 .section-title {
   display: flex;
   align-items: center;
   gap: 10px;
-  margin: 0 0 14px;
+  margin: 0 0 15px;
   padding-bottom: 9px;
   border-bottom: 1px solid var(--border);
   font-family: var(--font-display);
-  font-size: 15px;
+  font-size: clamp(13.5px, 1.1vw, 15.5px);
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -399,7 +408,7 @@ h1, h2, h3 {
 .section-num {
   color: var(--accent);
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 11.5px;
   font-weight: 600;
   letter-spacing: 0.06em;
 }
@@ -415,7 +424,7 @@ h1, h2, h3 {
 
 /* Profile */
 .profile-card {
-  padding: 16px 18px;
+  padding: clamp(14px, 1.6vw, 20px) clamp(15px, 1.8vw, 22px);
   border: 1px solid var(--border);
   border-left: 3px solid var(--accent);
   border-radius: var(--radius-sm);
@@ -423,20 +432,21 @@ h1, h2, h3 {
 }
 
 .profile-card p {
+  max-width: 68ch;
   margin: 0;
   color: var(--text);
-  font-size: 13.5px;
-  line-height: 1.72;
+  font-size: clamp(13px, 1vw, 14.5px);
+  line-height: 1.74;
 }
 
 /* Projects */
 .project-stack {
   display: grid;
-  gap: 12px;
+  gap: 13px;
 }
 
 .project-card {
-  padding: 16px 18px;
+  padding: clamp(14px, 1.6vw, 20px) clamp(15px, 1.8vw, 22px);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
   background: var(--panel-bg);
@@ -461,15 +471,16 @@ h1, h2, h3 {
 
 .project-head h3 {
   margin: 0;
-  font-size: 15.5px;
+  font-size: clamp(15px, 1.15vw, 16.5px);
   font-weight: 700;
 }
 
 .project-card p {
-  margin: 0 0 10px;
+  max-width: 66ch;
+  margin: 0 0 11px;
   color: var(--muted);
-  font-size: 12.8px;
-  line-height: 1.62;
+  font-size: clamp(12.5px, 0.94vw, 13.5px);
+  line-height: 1.66;
 }
 
 .project-scope {
@@ -478,10 +489,10 @@ h1, h2, h3 {
   gap: 6px;
   color: var(--subtle);
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 11px;
 }
 
-.project-scope i { color: var(--accent); font-size: 10px; }
+.project-scope i { color: var(--accent); font-size: 10.5px; }
 .project-scope.is-cyan i { color: var(--cyan); }
 
 /* Status Pills */
@@ -489,7 +500,7 @@ h1, h2, h3 {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  padding: 2px 8px;
+  padding: 2px 9px;
   border-radius: 999px;
   border: 1px solid var(--border);
   font-family: var(--font-mono);
@@ -522,9 +533,9 @@ h1, h2, h3 {
 .edu-timeline {
   position: relative;
   display: grid;
-  gap: 11px;
+  gap: 12px;
   margin: 0;
-  padding: 0 0 0 20px;
+  padding: 0 0 0 22px;
   list-style: none;
 }
 
@@ -540,7 +551,7 @@ h1, h2, h3 {
 
 .edu-item {
   position: relative;
-  padding: 13px 16px;
+  padding: clamp(12px, 1.3vw, 16px) clamp(14px, 1.5vw, 19px);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
   background: var(--panel-bg);
@@ -550,8 +561,8 @@ h1, h2, h3 {
 
 .edu-dot {
   position: absolute;
-  top: 18px;
-  left: -19px;
+  top: 19px;
+  left: -21px;
   width: 9px;
   height: 9px;
   border: 2px solid var(--accent);
@@ -581,13 +592,13 @@ h1, h2, h3 {
 
 .edu-item h3 {
   margin: 0;
-  font-size: 14px;
+  font-size: clamp(13.8px, 1.05vw, 15px);
   font-weight: 700;
 }
 
 .edu-year {
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 600;
   color: var(--accent);
   white-space: nowrap;
@@ -598,27 +609,27 @@ h1, h2, h3 {
 .edu-meta {
   margin: 0;
   color: var(--muted);
-  font-size: 12.2px;
-  line-height: 1.5;
+  font-size: clamp(12px, 0.9vw, 13px);
+  line-height: 1.52;
 }
 
 /* Secondary Column — Status Legend */
 .status-legend {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
-  margin-bottom: 12px;
+  gap: 7px;
+  margin-bottom: 13px;
 }
 
 .legend-chip {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  padding: 2px 8px;
+  gap: 6px;
+  padding: 3px 9px;
   border-radius: 999px;
   border: 1px solid var(--border);
   font-family: var(--font-mono);
-  font-size: 9.5px;
+  font-size: 10px;
   color: var(--muted);
 }
 
@@ -634,11 +645,11 @@ h1, h2, h3 {
 /* Skill Category Cards */
 .skill-groups {
   display: grid;
-  gap: 11px;
+  gap: 12px;
 }
 
 .skill-group {
-  padding: 13px 15px;
+  padding: clamp(13px, 1.4vw, 17px) clamp(14px, 1.5vw, 19px);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
   background: var(--panel-bg);
@@ -648,15 +659,16 @@ h1, h2, h3 {
 
 .skill-group-head {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
-  margin-bottom: 9px;
+  gap: 6px 10px;
+  margin-bottom: 10px;
 }
 
 .skill-group-head h3 {
   margin: 0;
-  font-size: 12.5px;
+  font-size: clamp(12.5px, 0.95vw, 13.5px);
   font-weight: 700;
   color: var(--text-strong);
   display: inline-flex;
@@ -666,36 +678,40 @@ h1, h2, h3 {
 
 .skill-group-head h3 i {
   color: var(--accent);
-  font-size: 11.5px;
+  font-size: 12px;
 }
 
 .skill-group-note {
-  margin: 8px 0 0;
+  margin: 9px 0 0;
   color: var(--subtle);
-  font-size: 11px;
-  line-height: 1.5;
+  font-size: 11.5px;
+  line-height: 1.54;
 }
 
 /* Compact Skill Tags with Authentic Official Logos */
 .tag-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 7px;
   margin: 0;
   padding: 0;
   list-style: none;
+}
+
+.tag-list-spaced {
+  margin-top: 6px;
 }
 
 .tag {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 4px 8px;
+  padding: 5px 9px;
   border: 1px solid var(--border);
   border-radius: 7px;
   background: var(--sheet-bg);
   color: var(--text);
-  font-size: 11.5px;
+  font-size: clamp(11px, 0.85vw, 12px);
   font-weight: 600;
   line-height: 1.3;
   transition: border-color 0.18s ease, transform 0.18s ease;
@@ -707,8 +723,8 @@ h1, h2, h3 {
 }
 
 .tag img {
-  width: 15px;
-  height: 15px;
+  width: 16px;
+  height: 16px;
   object-fit: contain;
   flex-shrink: 0;
 }
@@ -726,7 +742,7 @@ h1, h2, h3 {
 .tag-sub {
   color: var(--subtle);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 9.2px;
   font-weight: 500;
 }
 
@@ -737,16 +753,16 @@ h1, h2, h3 {
 .compact-list {
   display: grid;
   gap: 4px;
-  margin: 0 0 9px;
+  margin: 0 0 10px;
   padding: 0;
   list-style: none;
   color: var(--muted);
-  font-size: 11.8px;
+  font-size: clamp(11.5px, 0.88vw, 12.5px);
 }
 
 .compact-list li {
   position: relative;
-  padding-left: 13px;
+  padding-left: 14px;
 }
 
 .compact-list li::before {
@@ -758,8 +774,6 @@ h1, h2, h3 {
   font-weight: 700;
 }
 
-.compact-list.no-margin { margin-bottom: 0; }
-
 /* Sheet Footer */
 .resume-footer {
   display: flex;
@@ -767,12 +781,12 @@ h1, h2, h3 {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 16px 38px;
+  padding: clamp(13px, 1.4vw, 18px) clamp(16px, 3.2vw, 44px);
   border-top: 1px solid var(--border);
   background: var(--panel-bg);
   color: var(--subtle);
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 10.5px;
   letter-spacing: 0.03em;
 }
 
@@ -783,43 +797,69 @@ h1, h2, h3 {
 .resume-footer a:hover { text-decoration: underline; }
 
 /* ==========================================================================
-   Responsive Design
+   Responsive Breakpoints
    ========================================================================== */
-@media (max-width: 860px) {
-  body { padding: 18px 14px 40px; }
+@media (max-width: 960px) {
   .resume-header {
     grid-template-columns: 1fr;
-    gap: 20px;
-    padding: 26px 24px 22px;
   }
   .header-links {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    min-width: 0;
   }
   .resume-body {
     grid-template-columns: 1fr;
-    gap: 26px;
-    padding: 24px;
   }
-  .resume-footer { padding: 14px 24px; }
 }
 
-@media (max-width: 580px) {
-  .resume-toolbar { justify-content: flex-start; }
-  .toolbar-group { width: 100%; }
-  .toolbar-btn-primary { flex: 1; justify-content: center; }
-  .identity-row { align-items: flex-start; gap: 14px; }
-  .brand-monogram { width: 44px; height: 44px; font-size: 15px; border-radius: 11px; }
+@media (max-width: 620px) {
+  .resume-toolbar {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .toolbar-group {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    gap: 8px;
+  }
+  .toolbar-btn {
+    width: 100%;
+    min-width: 0;
+    padding: 8px 10px;
+    font-size: 11.5px;
+    gap: 6px;
+  }
   .subtitle span { display: block; }
   .subtitle .subtitle-sep { display: none; }
   .header-links { grid-template-columns: 1fr; }
-  .resume-header { padding: 22px 18px 18px; }
-  .resume-body { padding: 20px 18px 24px; }
-  .resume-footer { padding: 14px 18px; }
+  .resume-footer { font-size: 9.5px; }
+}
+
+@media (max-width: 400px) {
+  body { padding: 10px 8px 28px; }
+  .resume-sheet { border-radius: 12px; }
+  .resume-header { padding: 16px 14px 14px; }
+  .resume-body { padding: 16px 14px 18px; }
+  .resume-footer { padding: 12px 14px; }
+  .toolbar-group { gap: 6px; }
+  .toolbar-btn {
+    min-height: 36px;
+    padding: 7px 6px;
+    font-size: 10.5px;
+    line-height: 1.2;
+    text-align: center;
+    white-space: normal;
+  }
+  .edu-timeline { padding-left: 16px; }
+  .edu-dot { left: -15px; width: 8px; height: 8px; }
+  .profile-link { padding: 9px 11px; gap: 10px; }
+  .profile-link-icon { width: 30px; height: 30px; font-size: 13px; }
 }
 
 /* ==========================================================================
-   Print / PDF Export Stylesheet (crisp, single-page A4/Letter friendly)
+   Print / PDF Export Stylesheet (crisp, single-page A4 sheet)
    ========================================================================== */
 @page {
   size: A4 portrait;
@@ -903,6 +943,8 @@ h1, h2, h3 {
   .identity-row { gap: 12px !important; }
   .identity-text h1 { font-size: 24px !important; margin-bottom: 3px !important; }
   .subtitle { font-size: 10.2px !important; }
+  .subtitle span { display: inline !important; }
+  .subtitle .subtitle-sep { display: inline !important; }
   .header-meta-row { margin-top: 9px !important; gap: 6px !important; }
   .meta-chip { padding: 3px 8px !important; font-size: 9px !important; }
 
@@ -935,12 +977,12 @@ h1, h2, h3 {
   .profile-card,
   .project-card,
   .skill-group { padding: 9px 11px !important; }
-  .profile-card p { font-size: 10.3px !important; line-height: 1.48 !important; }
+  .profile-card p { max-width: none !important; font-size: 10.3px !important; line-height: 1.48 !important; }
 
   .project-stack { gap: 8px !important; }
   .project-head { margin-bottom: 4px !important; }
   .project-head h3 { font-size: 11.8px !important; }
-  .project-card p { font-size: 10px !important; margin-bottom: 5px !important; line-height: 1.44 !important; }
+  .project-card p { max-width: none !important; font-size: 10px !important; margin-bottom: 5px !important; line-height: 1.44 !important; }
   .project-scope { font-size: 8.8px !important; }
 
   .edu-timeline { gap: 7px !important; padding-left: 16px !important; }
@@ -959,6 +1001,7 @@ h1, h2, h3 {
   .skill-group-note { font-size: 8.6px !important; margin-top: 5px !important; }
 
   .tag-list { gap: 4px !important; }
+  .tag-list-spaced { margin-top: 4px !important; }
   .tag { padding: 2.5px 6px !important; font-size: 9.2px !important; gap: 4px !important; border-radius: 5px !important; }
   .tag img { width: 12px !important; height: 12px !important; }
   .tag-sub { font-size: 7.5px !important; }
