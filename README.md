@@ -8,10 +8,12 @@ A responsive, single-page cybersecurity researcher portfolio built with semantic
 .
 ├── .gitignore
 ├── index.html
+├── resume.html
 ├── README.md
 └── assets/
     ├── css/
-    │   └── style.css
+    │   ├── style.css
+    │   └── resume.css
     ├── js/
     │   └── script.js
     ├── images/
