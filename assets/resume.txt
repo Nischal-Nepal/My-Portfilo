@@ -1,0 +1,49 @@
+NISCHAL NEPAL
+Cybersecurity Enthusiast | Security Researcher in Training
+Nepal
+
+PROFILE
+Technology enthusiast with a three-year Diploma in Computer Engineering, Higher
+Secondary Education (+2), and a completed cybersecurity course from Deerwalk
+Institution. Continuing to develop practical knowledge in cybersecurity,
+network security, ethical hacking, OSINT, Linux, and web application security.
+
+EDUCATION
+Diploma in Computer Engineering — 3 years, completed
+Institution and completion date: Add details
+
+Higher Secondary Education (+2) — completed
+Institution and completion date: Add details
+
+Cybersecurity course — completed
+Provider: Deerwalk Institution
+Course title and completion date: Add details
+
+Further cybersecurity learning — ongoing
+
+TECHNICAL SKILLS
+Programming: Python (basic), Rust (learning), Bash / shell scripting
+Networking: Networking fundamentals, TCP/IP, DNS, DHCP, OSI model,
+network troubleshooting
+Linux: Linux administration
+Web: HTML5, CSS3, JavaScript, responsive web design, DOM manipulation
+Development tools: Git, GitHub
+Cybersecurity areas of interest: Network security, web application security,
+OSINT, ethical hacking in authorized labs
+
+PROJECTS
+OSINT-focused website — independently developed; ongoing.
+Add confirmed features, technologies, repository URL, and live demo if available.
+
+Keylogger security study — authorized educational lab project.
+Focus on safe lab use, defensive awareness, detection, and prevention.
+Add confirmed technologies and a verified repository URL if appropriate.
+
+To-do list — browser-based practice project using HTML, CSS, and JavaScript.
+Repository: https://github.com/Nischal-Nepal/ToDo-Program
+
+PROFILES
+GitHub: https://github.com/Nischal-Nepal
+LinkedIn: https://www.linkedin.com/in/nischal-nepal-6b78b7354/
+
+Replace the editable placeholders above with verified details before sharing.

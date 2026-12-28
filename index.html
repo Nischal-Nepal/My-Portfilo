@@ -1,237 +1,284 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-    <title>Portfolio - Navbar</title>
-    
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0e0c">
+  <meta name="description" content="Nischal Nepal is a cybersecurity enthusiast and security researcher in training from Nepal, focused on network security, ethical hacking, OSINT, Linux, and web application security.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nischal Nepal | Cybersecurity">
+  <meta property="og:description" content="Cybersecurity enthusiast and security researcher in training from Nepal.">
+  <meta property="og:image" content="My-Pic.png">
+  <title>Nischal Nepal | Cybersecurity Enthusiast</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="navbar shell" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Nischal Nepal home">
+        <span class="brand-mark" aria-hidden="true">NN</span>
+        <span>Nischal Nepal<span class="brand-dot">.</span></span>
+      </a>
+      <div class="nav-panel" id="nav-panel">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#journey">Learning</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle icon-button" type="button" aria-label="Switch to light theme" title="Switch theme">
+          <i class="fa-solid fa-sun" aria-hidden="true"></i>
+        </button>
+        <button class="menu-toggle icon-button" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Open navigation menu">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
 
-
-    <!-- nav-bar section -->
-
-    <header>
-        <nav class="navbar">
-            <div class="logo">Er. NISCHAL NEPAL</div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <div class="menu-icon">&#9776;</div>
-        </nav>
-    </header>
-
-      
-    <!-- home section -->
-    <section id="home">
-        <div class="container">
-            <div class="text-content">
-                <h1>Hi, I'm <span class="highlight">Nischal Nepal</span></h1>
-                <h2 class="typing-text"></h2>
-                <p>Hi, I'm Nischal Nepal from Nepal. I'm pursuing engineering in web development specialization and looking forward to enhancing my skills more in this field.</p>
-                <!-- <div class="buttons">
-                    <a href="resume.pdf" class="btn">Download Resume</a>
-                    <a href="#contact" class="btn">Hire Me</a>
-                </div> -->
-            </div>
-            <div class="image-content">
-                <img src="My-Pic.png" alt="Your Photo">
-            </div>
+  <main id="main">
+    <section class="hero section shell" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy" data-reveal>
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Based in Nepal <span class="eyebrow-separator">/</span> Learning in public</p>
+        <h1 id="hero-title">Hi, I'm <span class="text-accent">Nischal Nepal.</span></h1>
+        <p class="hero-role"><span class="role-prefix">I am a </span><span class="typing-text">Cybersecurity Enthusiast</span><span class="typing-cursor" aria-hidden="true"></span></p>
+        <p class="hero-description">Cybersecurity enthusiast and security researcher in training, building a foundation in network security, ethical hacking, OSINT, Linux, and web application security.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my projects <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="button button-secondary" href="assets/resume.txt" download>Download CV <i class="fa-solid fa-download" aria-hidden="true"></i></a>
         </div>
+        <div class="hero-socials" aria-label="Social profiles">
+          <a href="https://github.com/Nischal-Nepal" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub <span class="visually-hidden">(opens in a new tab)</span></a>
+          <a href="https://www.linkedin.com/in/nischal-nepal-6b78b7354/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn <span class="visually-hidden">(opens in a new tab)</span></a>
+        </div>
+      </div>
+      <div class="hero-visual" data-reveal>
+        <div class="portrait-frame">
+          <div class="portrait-topline"><span>PROFILE / NP</span><span>01 — 04</span></div>
+          <img src="My-Pic.png" alt="Portrait of Nischal Nepal" width="433" height="577" fetchpriority="high">
+          <div class="portrait-caption"><span class="status-dot" aria-hidden="true"></span><span>Cybersecurity <small>STUDENT &amp; BUILDER</small></span></div>
+        </div>
+        <span class="orbit orbit-one" aria-hidden="true"></span>
+        <span class="orbit orbit-two" aria-hidden="true"></span>
+      </div>
+      <a class="scroll-cue" href="#about"><span>SCROLL TO EXPLORE</span><i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
     </section>
 
-
-
-    <!-- About Section -->
-<section id="about">
-    <div class="container">
-        <div class="text-content">
-            <h2>About Me</h2>
-            <p>Hi, I am Nischal Nepal, a Front-End Developer from Nepal. I am pursuing Computer Engineering with web development specialization. I enjoy learning and applying new technologies to create beautiful and easy-to-use websites.</p>
-            <p>At present, I am working with HTML, CSS, and JavaScript, and I keep enhancing my skills to go further into front-end development and more. I wish to design more effective user experiences and be involved in impactful projects in the technology space.</p>
+    <section class="section section-muted" id="about" aria-labelledby="about-title">
+      <div class="shell">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">01 / ABOUT</p>
+          <h2 id="about-title">Curious by nature.<br><span class="text-accent">Security-minded by choice.</span></h2>
         </div>
-        <div class="image-content">
-            <img src="My-Pic.png" alt="Nischal Nepal">
+        <div class="about-grid">
+          <div class="about-copy" data-reveal>
+            <p>I’m Nischal, a technology enthusiast from Nepal with a three-year Diploma in Computer Engineering and a growing focus on cybersecurity. I have also completed Higher Secondary Education (+2) and a cybersecurity course from Deerwalk Institution.</p>
+            <p>I enjoy learning how systems and networks work, exploring security in authorized environments, and building practical projects. My current learning interests include network security, ethical hacking, Linux, OSINT, and web application security.</p>
+            <p>My goal is to deepen my technical foundation through consistent study and hands-on practice, and to grow into a responsible security professional.</p>
+          </div>
+          <div class="about-aside" data-reveal>
+            <div class="fact-card"><span class="fact-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span><div><strong>Computer Engineering</strong><span>3-year diploma completed</span></div></div>
+            <div class="fact-card"><span class="fact-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span><div><strong>Cybersecurity</strong><span>Course completed · further learning</span></div></div>
+            <div class="fact-card"><span class="fact-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span><div><strong>Nepal</strong><span>Learning and building locally</span></div></div>
+          </div>
         </div>
+        <div class="interest-row" data-reveal>
+          <span class="interest-label">AREAS OF INTEREST</span>
+          <ul class="tag-list">
+            <li>Network security</li><li>Ethical hacking</li><li>Web application security</li><li>OSINT</li><li>Linux</li><li>Programming</li><li>Security research</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="education" aria-labelledby="education-title">
+      <div class="section-heading" data-reveal>
+        <p class="eyebrow">02 / EDUCATION</p>
+        <h2 id="education-title">Learning, one layer at a time.</h2>
+        <p class="section-intro">A foundation in engineering, with continued learning in cybersecurity. Institution and date details are left editable where they were not provided.</p>
+      </div>
+      <ol class="timeline">
+        <li class="timeline-item" data-reveal>
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <div class="timeline-card"><div class="timeline-meta"><span>COMPLETED</span><span>Date: <strong>Add date</strong></span></div><h3>Diploma in Computer Engineering</h3><p>Three-year program · Institution: <strong>Add institution name</strong></p></div>
+        </li>
+        <li class="timeline-item" data-reveal>
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <div class="timeline-card"><div class="timeline-meta"><span>COMPLETED</span><span>Date: <strong>Add date</strong></span></div><h3>Higher Secondary Education (+2)</h3><p>Institution: <strong>Add institution name</strong></p></div>
+        </li>
+        <li class="timeline-item" data-reveal>
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <div class="timeline-card"><div class="timeline-meta"><span>COMPLETED</span><span>Date: <strong>Add date</strong></span></div><h3>Cybersecurity Course</h3><p>Provider: Deerwalk Institution</p></div>
+        </li>
+        <li class="timeline-item" data-reveal>
+          <span class="timeline-marker timeline-marker-active" aria-hidden="true"></span>
+          <div class="timeline-card"><div class="timeline-meta"><span>ONGOING</span><span>In progress</span></div><h3>Further Cybersecurity Learning</h3><p>Continuing independent study and practical development. Add specific courses or labs as completed.</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section section-muted" id="skills" aria-labelledby="skills-title">
+      <div class="shell">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">03 / TECHNICAL SKILLS</p>
+          <h2 id="skills-title">A practical foundation.<br><span class="text-accent">Always in progress.</span></h2>
+          <p class="section-intro">No proficiency scores—just the areas and levels you have identified.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card" data-reveal>
+            <div class="card-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></div><h3>Programming</h3>
+            <ul class="skill-list"><li><span>Python</span><span class="skill-level">Basic</span></li><li><span>Rust</span><span class="skill-level">Learning</span></li><li><span>Bash / Shell scripting</span></li></ul>
+          </article>
+          <article class="skill-card" data-reveal>
+            <div class="card-icon"><i class="fa-solid fa-network-wired" aria-hidden="true"></i></div><h3>Networking</h3>
+            <ul class="skill-list"><li>Networking fundamentals</li><li>TCP/IP</li><li>DNS &amp; DHCP</li><li>OSI model</li><li>Network troubleshooting</li></ul>
+          </article>
+          <article class="skill-card" data-reveal>
+            <div class="card-icon"><i class="fa-brands fa-linux" aria-hidden="true"></i></div><h3>Linux</h3>
+            <ul class="skill-list"><li>Linux administration</li></ul>
+          </article>
+          <article class="skill-card" data-reveal>
+            <div class="card-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></div><h3>Web technologies</h3>
+            <ul class="skill-list"><li>HTML5 &amp; CSS3</li><li>JavaScript</li><li>Responsive web design</li><li>DOM manipulation</li></ul>
+          </article>
+          <article class="skill-card" data-reveal>
+            <div class="card-icon"><i class="fa-brands fa-git-alt" aria-hidden="true"></i></div><h3>Development tools</h3>
+            <ul class="skill-list"><li>Git</li><li>GitHub</li></ul>
+          </article>
+          <article class="skill-card skill-card-accent" data-reveal>
+            <div class="card-icon"><i class="fa-solid fa-user-shield" aria-hidden="true"></i></div><h3>Cybersecurity focus</h3>
+            <ul class="skill-list"><li>Network security</li><li>Web application security</li><li>OSINT</li><li>Ethical hacking (interest; authorized environments only)</li></ul>
+          </article>
+        </div>
+        <div class="tools-panel" data-reveal>
+          <div class="tools-heading"><p class="eyebrow">CYBERSECURITY TOOLBOX</p><h3>Tools of interest</h3><p>Tool-specific proficiency was not provided, so these are listed as interests only.</p></div>
+          <div class="tool-status-grid">
+            <div class="tool-status-card"><span>Hands-on experience</span><p>No specific tool experience confirmed yet.</p></div>
+            <div class="tool-status-card"><span>Currently learning</span><p>Tool-specific learning status not provided yet.</p></div>
+          </div>
+          <div class="tool-interest"><p class="eyebrow">AREAS TO EXPLORE</p><ul class="tool-tags"><li>Nmap</li><li>Wireshark</li><li>Burp Suite</li><li>Metasploit Framework</li><li>OWASP ZAP</li><li>Gobuster</li><li>SQLmap</li><li>John the Ripper</li><li>Nikto</li><li>Maltego</li></ul></div>
+          <p class="tools-note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Update a tool’s category only when the experience or learning status is accurate.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading section-heading-row" data-reveal>
+        <div><p class="eyebrow">04 / PROJECTS &amp; PRACTICAL LABS</p><h2 id="projects-title">Built to learn.<br><span class="text-accent">Shared with care.</span></h2></div>
+        <p class="section-intro">A small collection of projects and study work. Details are intentionally limited where implementation or links have not yet been provided.</p>
+      </div>
+      <div class="project-filters" role="group" aria-label="Filter projects">
+        <button class="filter-button is-selected" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-button" type="button" data-filter="cybersecurity" aria-pressed="false">Cybersecurity</button>
+        <button class="filter-button" type="button" data-filter="web" aria-pressed="false">Web &amp; software</button>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card" data-category="cybersecurity" data-reveal>
+          <div class="project-topline"><span class="project-icon"><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i></span><span class="project-category">OSINT · WEB</span></div>
+          <h3>OSINT-focused website</h3>
+          <p>An independently developed website focused on OSINT. It is an ongoing project; specific features, technologies, and public links can be added once confirmed.</p>
+          <ul class="project-tech"><li>Technology details to add</li></ul>
+          <div class="project-links"><a href="https://github.com/Nischal-Nepal?tab=repositories" target="_blank" rel="noopener noreferrer">Browse GitHub repositories <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><span>Live demo: add when available</span></div>
+        </article>
+        <article class="project-card" data-category="cybersecurity" data-reveal>
+          <div class="project-topline"><span class="project-icon"><i class="fa-solid fa-key" aria-hidden="true"></i></span><span class="project-category">CYBERSECURITY · LAB</span></div>
+          <h3>Keylogger security study</h3>
+          <p>An authorized educational lab project for understanding keylogging risks and defensive security. Keep implementation details focused on safe lab use, detection, and prevention; never collect another person’s keystrokes.</p>
+          <ul class="project-tech"><li>Technologies: add confirmed stack</li><li>Controlled lab only</li></ul>
+          <div class="project-links"><span>Repository: add verified project URL</span><span>Live demo: not applicable</span></div>
+        </article>
+        <article class="project-card" data-category="web" data-reveal>
+          <div class="project-topline"><span class="project-icon"><i class="fa-solid fa-list-check" aria-hidden="true"></i></span><span class="project-category">WEB · PRACTICE</span></div>
+          <h3>To-do list</h3>
+          <p>A small browser-based practice project for working with responsive layouts, JavaScript, DOM manipulation, and event handling.</p>
+          <ul class="project-tech"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="project-links"><a href="https://github.com/Nischal-Nepal/ToDo-Program" target="_blank" rel="noopener noreferrer">View repository <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><span>Live demo: add when available</span></div>
+        </article>
+        <article class="project-card project-placeholder" data-category="cybersecurity" data-reveal>
+          <div class="project-topline"><span class="project-icon"><i class="fa-solid fa-flask" aria-hidden="true"></i></span><span class="project-category">PRACTICAL LABS</span></div>
+          <h3>More labs coming as they’re completed</h3>
+          <p>Reserved for confirmed network-scanning exercises, web security tests, Linux labs, and Python scripts. Add a short safe description, technologies, and repository link for each completed project.</p>
+          <ul class="project-tech"><li>Projects not yet specified</li></ul>
+          <div class="project-links"><a href="https://github.com/Nischal-Nepal?tab=repositories" target="_blank" rel="noopener noreferrer">Explore GitHub <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><span>No unverified work listed</span></div>
+        </article>
+      </div>
+      <p class="filter-empty" hidden>No projects in this category yet.</p>
+    </section>
+
+    <section class="section section-muted" id="journey" aria-labelledby="journey-title">
+      <div class="shell journey-grid">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">05 / LEARNING JOURNEY</p>
+          <h2 id="journey-title">Progress over posturing.</h2>
+          <p class="section-intro">My current focus is building solid fundamentals and practicing responsibly. I’ll add specific labs and milestones as they’re completed.</p>
+          <a class="text-link" href="https://github.com/Nischal-Nepal" target="_blank" rel="noopener noreferrer">Follow my work on GitHub <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <div class="journey-list" data-reveal>
+          <article><span class="journey-index">01</span><div><h3>Strengthen the fundamentals</h3><p>Continue learning networking, Linux, and core security concepts.</p></div><span class="journey-status">ONGOING</span></article>
+          <article><span class="journey-index">02</span><div><h3>Practice in authorized environments</h3><p>Build practical understanding through controlled labs and personal projects.</p></div><span class="journey-status">ONGOING</span></article>
+          <article><span class="journey-index">03</span><div><h3>Keep building and documenting</h3><p>Develop programming skills and share verified project details.</p></div><span class="journey-status">ONGOING</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="certifications" aria-labelledby="certifications-title">
+      <div class="cert-card" data-reveal>
+        <div class="card-icon"><i class="fa-solid fa-certificate" aria-hidden="true"></i></div>
+        <div><p class="eyebrow">06 / CERTIFICATIONS</p><h2 id="certifications-title">Course completed. Credentials kept factual.</h2><p>Cybersecurity course — Deerwalk Institution (completed). Add the official course title, certificate link, and completion date if you wish to publish them. No separate certifications have been provided.</p></div>
+        <span class="credential-status">COURSE</span>
+      </div>
+    </section>
+
+    <section class="section github-section" id="github" aria-labelledby="github-title">
+      <div class="shell github-card" data-reveal>
+        <div class="github-copy"><p class="eyebrow">07 / GITHUB PROFILE</p><h2 id="github-title">Learning in the open.</h2><p>Visit my GitHub profile to explore repositories and follow my ongoing work.</p><a class="button button-primary" href="https://github.com/Nischal-Nepal" target="_blank" rel="noopener noreferrer">Visit GitHub profile <i class="fa-brands fa-github" aria-hidden="true"></i></a></div>
+        <div class="github-mark" aria-hidden="true"><i class="fa-brands fa-github"></i></div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="contact" aria-labelledby="contact-title">
+      <div class="shell contact-grid">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">08 / CONTACT</p>
+          <h2 id="contact-title">Let’s connect.</h2>
+          <p class="section-intro">For professional conversations, learning opportunities, or project discussions, reach out through LinkedIn or configure the contact form.</p>
+          <a class="contact-social" href="https://www.linkedin.com/in/nischal-nepal-6b78b7354/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin" aria-hidden="true"></i><span>Connect on LinkedIn<small>linkedin.com/in/nischal-nepal-6b78b7354</small></span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+          <a class="contact-social" href="https://github.com/Nischal-Nepal" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span>Explore GitHub<small>github.com/Nischal-Nepal</small></span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        </div>
+        <form class="contact-form" data-endpoint="" data-reveal>
+          <h3>Send a message</h3>
+          <p class="form-note">Connect a Formspree endpoint to receive submissions. Setup steps are in the README.</p>
+          <label for="contact-name">Your name</label>
+          <input id="contact-name" name="name" type="text" autocomplete="name" required>
+          <label for="contact-email">Email address</label>
+          <input id="contact-email" name="email" type="email" autocomplete="email" required>
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="message" rows="5" required></textarea>
+          <button class="button button-primary form-submit" type="submit">Send message <i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">NN</span><span>Nischal Nepal<span class="brand-dot">.</span></span></a>
+      <p>Cybersecurity enthusiast <span aria-hidden="true">·</span> Nepal</p>
+      <div class="footer-links"><a href="https://github.com/Nischal-Nepal" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)"><i class="fa-brands fa-github" aria-hidden="true"></i></a><a href="https://www.linkedin.com/in/nischal-nepal-6b78b7354/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a></div>
+      <small>© <span id="current-year">2026</span> Nischal Nepal. Built with care.</small>
     </div>
-</section>
-
-
-
-    <!-- Experience section -->
-<section id="experience">
-    <div class="container">
-        <div class="text-content">
-            <h2>Experience</h2>
-            <p>Though I am still learning and improving my skills, I have gained hands-on experience through various small projects. Below are some of the tools and technologies I am currently working with:</p>
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>Linux OS</li>
-                <li>GitHub</li>
-            </ul>
-            <p>I am actively working on improving my skills and applying them through these small projects. I'm excited to keep learning and expanding my knowledge!</p>
-        </div>
-        <div class="image-content">
-            <img src="My-Pic.png" alt="Experience Image">
-        </div>
-    </div>
-</section>
-
-<!-- GitHub Link Section -->
-<section id="github-link">
-    <div class="container">
-        <div class="text-content">
-            <h2>Find Me on GitHub</h2>
-            <p>Check out my practcies and projects on GitHub:</p>
-            <a href="https://github.com/Nischal-Nepal?tab=repositories" target="_blank" class="btn">Visit My GitHub</a>
-        </div>
-    </div>
-</section>
-
-
-
- <!-- Projects Section -->
-<section id="projects">
-    <div class="container">
-        <div class="text-content">
-            <h2>My Projects</h2>
-            <p>Though I am still learning and improving, I have worked on several small practice projects. These projects help me refine my skills in HTML, CSS, and JavaScript, and I am continuously working on creating better solutions. Below are some of the practice projects I am currently working on:</p>
-        </div>
-        <div class="projects-list">
-            <!-- Example project -->
-            <div class="project-item">
-                <h3>Project 1: Responsive Website</h3>
-                <p>This is a simple responsive website built using HTML CSS and  JavaScript to practice layout design and responsiveness.</p>
-                <a href="https://github.com/Nischal-Nepal?tab=repositories" target="_blank" class="btn">View on GitHub</a>
-            </div>
-            <div class="project-item">
-                <h3>Project 2: JavaScript To-Do List</h3>
-                <p>This is a to-do list app built with HTML, CSS, and JavaScript to practice DOM manipulation and event handling.</p>
-                <a href="https://github.com/Nischal-Nepal/ToDo-Program" target="_blank" class="btn">View on GitHub</a>
-            </div>
-        </div>
-    </div>
-</section>
-
-
-
- <!-- Skills Section -->
-<section id="skills">
-    <div class="container">
-        <h2>My Skills</h2>
-        <div class="skills-list">
-            <div class="skill">
-                <h3>HTML</h3>
-                <div class="progress-bar">
-                    <div class="progress" style="width: 90%;"></div>
-                </div>
-            </div>
-            <div class="skill">
-                <h3>CSS</h3>
-                <div class="progress-bar">
-                    <div class="progress" style="width: 80%;"></div>
-                </div>
-            </div>
-            <div class="skill">
-                <h3>JavaScript</h3>
-                <div class="progress-bar">
-                    <div class="progress" style="width: 70%;"></div>
-                </div>
-            </div>
-            <div class="skill">
-                <h3>Git</h3>
-                <div class="progress-bar">
-                    <div class="progress" style="width: 60%;"></div>
-                </div>
-            </div>
-            <div class="skill">
-                <h3>Linux</h3>
-                <div class="progress-bar">
-                    <div class="progress" style="width: 50%;"></div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-
-
- <!-- Contact Section -->
-<section id="contact">
-    <div class="contact-main">
-        <div class="contact-details">
-            <h3>PERSONAL DETAILS</h3>
-            <table>
-                <tr>
-                    <th>Name:</th>
-                    <td>Er. Nischal Nepal</td>
-                </tr>
-                <tr>
-                    <th>Email:</th>
-                    <td>nischalxettri24@gmail.com</td>
-                </tr>
-                <tr>
-                    <th>Address:</th>
-                    <td>Nijadh-5(Bagdev), Bara - Nepal</td>
-                </tr>
-                <tr>
-                    <th>Contact No:</th>
-                    <td>+9779812243827, Personal No: +9779845434753</td>
-                </tr>
-                <tr>
-                    <th>Social Media:</th>
-                    <td>
-                        <div class="social-media">
-                            <i class="fa-brands fa-linkedin"></i>
-                            <a href="https://www.facebook.com/nischal.nepal.1610/">Facebook</a>
-                            <i class="fa-brands fa-square-facebook"></i>
-                            <a href="#">Instagram</a>
-                            <i class="fa-brands fa-instagram"></i>
-                            <a href="https://www.linkedin.com/in/nischal-nepal-6b78b7354/">linkedin</a>
-                        </div>
-                    </td>
-                </tr>
-            </table>
-        </div>
-
-        <div class="contact-form">
-            <p>Leave A Message</p>
-            <form>
-                <label for="username">Full Name</label>
-                <input type="text" id="username" placeholder="Enter Your Name" required>
-                
-                <label for="email">Email Address</label>
-                <input type="email" id="email" placeholder="Enter Your Email Address" required>
-                
-                <label for="message">Leave Message</label>
-                <textarea id="message" placeholder="Write your message..." required></textarea>
-                
-                <button type="submit" class="btn">Send Message</button>
-            </form>
-        </div>
-    </div>
-</section>
-
-<!-- Footer -->
-<div class="footer-last">
-    <div class="footer-div">
-        <p>Doing late is better than not doing. 💪</p>
-    </div>
-</div>
-
-
-
-
-    <script src="script.Js"></script>
-
+  </footer>
 </body>
 </html>
