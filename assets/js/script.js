@@ -84,25 +84,31 @@ if (menuToggle && navPanel) {
 }
 
 /* --------------------------------------------------------------------------
-   Scroll Progress Indicator (lightweight rAF)
+   Navbar Glass Scroll State & Scroll Progress Indicator (lightweight rAF)
    -------------------------------------------------------------------------- */
-if (scrollProgress && !reducedMotion.matches) {
+const siteHeader = document.querySelector(".site-header");
+if (siteHeader || (scrollProgress && !reducedMotion.matches)) {
   let ticking = false;
-  function updateProgress() {
+  function updateHeaderOnScroll() {
     const scrollTop = window.scrollY || document.documentElement.scrollTop;
-    const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-    const ratio = Math.min(1, Math.max(0, scrollTop / maxScroll));
-    scrollProgress.style.transform = `scaleX(${ratio})`;
+    if (siteHeader) {
+      siteHeader.classList.toggle("is-scrolled", scrollTop > 18);
+    }
+    if (scrollProgress && !reducedMotion.matches) {
+      const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      const ratio = Math.min(1, Math.max(0, scrollTop / maxScroll));
+      scrollProgress.style.transform = `scaleX(${ratio})`;
+    }
     ticking = false;
   }
 
   window.addEventListener("scroll", () => {
     if (!ticking) {
-      window.requestAnimationFrame(updateProgress);
+      window.requestAnimationFrame(updateHeaderOnScroll);
       ticking = true;
     }
   }, { passive: true });
-  updateProgress();
+  updateHeaderOnScroll();
 }
 
 /* --------------------------------------------------------------------------
@@ -220,7 +226,7 @@ if ("IntersectionObserver" in window && observedSections.length) {
         else link.removeAttribute("aria-current");
       });
     });
-  }, { rootMargin: "-30% 0px -58% 0px" });
+  }, { rootMargin: "-18% 0px -68% 0px" });
 
   observedSections.forEach((section) => navigationObserver.observe(section));
 }
