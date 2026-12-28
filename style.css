@@ -3,7 +3,6 @@
   --bg: #0b0e0c;
   --bg-soft: #101512;
   --surface: #141a16;
-  --surface-raised: #18211b;
   --text: #eef2ee;
   --muted: #a0aaa2;
   --subtle: #747f76;
@@ -25,7 +24,6 @@
   --bg: #f5f7f4;
   --bg-soft: #edf1ec;
   --surface: #fff;
-  --surface-raised: #f7faf6;
   --text: #18211b;
   --muted: #58645b;
   --subtle: #727e74;
@@ -205,7 +203,7 @@ h1 { max-width: 690px; margin-bottom: 15px; font-size: clamp(42px, 5.2vw, 67px);
 
 /* About and section headings */
 .section-heading { max-width: 740px; margin-bottom: 46px; }
-.section-heading h2, .github-copy h2 { margin-bottom: 16px; font-size: clamp(30px, 4vw, 45px); font-weight: 800; letter-spacing: -.055em; }
+.section-heading h2 { margin-bottom: 16px; font-size: clamp(30px, 4vw, 45px); font-weight: 800; letter-spacing: -.055em; }
 .section-intro { max-width: 600px; margin-bottom: 0; color: var(--muted); font-size: 14px; line-height: 1.85; }
 .about-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 85px; align-items: start; }
 .about-copy { color: var(--muted); font-size: 14px; line-height: 1.95; }
@@ -216,10 +214,8 @@ h1 { max-width: 690px; margin-bottom: 15px; font-size: clamp(42px, 5.2vw, 67px);
 .fact-card strong, .fact-card span:not(.fact-icon) { display: block; }
 .fact-card strong { font-size: 12px; }
 .fact-card div > span { color: var(--muted); font-size: 11px; }
-.interest-row { display: flex; align-items: flex-start; gap: 27px; margin-top: 42px; padding-top: 25px; border-top: 1px solid var(--border); }
-.interest-label { padding-top: 7px; color: var(--subtle); font-family: var(--font-mono); font-size: 9px; letter-spacing: .1em; white-space: nowrap; }
-.tag-list, .tool-tags, .project-tech { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
-.tag-list li, .tool-tags li, .project-tech li { padding: 6px 10px; border: 1px solid var(--border); border-radius: 999px; color: var(--muted); font-size: 10px; font-weight: 600; }
+.tool-tags, .project-tech { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.tool-tags li, .project-tech li { padding: 6px 10px; border: 1px solid var(--border); border-radius: 999px; color: var(--muted); font-size: 10px; font-weight: 600; }
 
 /* Education timeline */
 .timeline { position: relative; display: grid; gap: 14px; max-width: 800px; margin: 0; padding: 0 0 0 25px; list-style: none; }
@@ -245,19 +241,8 @@ h1 { max-width: 690px; margin-bottom: 15px; font-size: clamp(42px, 5.2vw, 67px);
 .skill-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .skill-level { color: var(--accent); font-family: var(--font-mono); font-size: 9px; }
 .skill-card-accent { background: linear-gradient(145deg, var(--accent-wash), var(--surface) 75%); }
-.tools-panel { display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 19px; padding: 25px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
-.tools-panel .eyebrow { margin-bottom: 9px; font-size: 9px; }
-.tools-panel h3 { margin-bottom: 7px; font-size: 16px; }
-.tools-heading > p:last-child { max-width: 440px; margin-bottom: 0; color: var(--muted); font-size: 11px; }
-.tool-status-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-.tool-status-card { padding: 13px 15px; border: 1px solid var(--border); border-radius: var(--radius-small); background: var(--bg-soft); }
-.tool-status-card span { color: var(--accent); font-size: 10px; font-weight: 800; }
-.tool-status-card p { margin: 4px 0 0; color: var(--muted); font-size: 10px; }
-.tool-interest > .eyebrow { color: var(--subtle); }
 .tool-tags { gap: 7px; }
 .tool-tags li { padding: 6px 9px; font-family: var(--font-mono); font-size: 9px; }
-.tools-note { display: flex; align-items: center; gap: 8px; margin: 0; padding-top: 14px; border-top: 1px solid var(--border); color: var(--subtle); font-size: 10px; }
-.tools-note i { color: var(--accent); }
 
 /* Projects */
 .section-heading-row { display: flex; max-width: none; align-items: end; justify-content: space-between; gap: 35px; }
@@ -278,10 +263,9 @@ h1 { max-width: 690px; margin-bottom: 15px; font-size: clamp(42px, 5.2vw, 67px);
 .project-links a { color: var(--accent); font-size: 10px; font-weight: 800; }
 .project-links a i { margin-left: 3px; font-size: 9px; }
 .project-links span { color: var(--subtle); font-size: 9px; }
-.project-placeholder { border-style: dashed; background: color-mix(in srgb, var(--surface) 65%, transparent); }
 .filter-empty { margin: 24px 0 0; color: var(--muted); font-size: 13px; }
 
-/* Journey, credentials, GitHub and contact */
+/* Journey and contact */
 .journey-grid { display: grid; grid-template-columns: .82fr 1.18fr; gap: 80px; align-items: center; }
 .journey-grid .section-heading { margin-bottom: 0; }
 .journey-grid .text-link { margin-top: 25px; color: var(--accent); }
@@ -291,19 +275,6 @@ h1 { max-width: 690px; margin-bottom: 15px; font-size: clamp(42px, 5.2vw, 67px);
 .journey-list h3 { margin-bottom: 5px; font-size: 13px; }
 .journey-list p { margin-bottom: 0; color: var(--muted); font-size: 11px; }
 .journey-status { padding-top: 2px; color: var(--subtle); font-family: var(--font-mono); font-size: 8px; letter-spacing: .07em; }
-.cert-card { display: grid; grid-template-columns: 48px 1fr auto; gap: 18px; align-items: center; padding: 25px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
-.cert-card .card-icon { width: 45px; height: 45px; }
-.cert-card .eyebrow { margin-bottom: 9px; }
-.cert-card h2 { margin-bottom: 8px; font-size: 17px; }
-.cert-card p:last-child { max-width: 720px; margin-bottom: 0; color: var(--muted); font-size: 11px; }
-.credential-status { align-self: start; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 999px; color: var(--accent); font-family: var(--font-mono); font-size: 8px; letter-spacing: .08em; }
-.github-section { padding-top: 35px; }
-.github-card { position: relative; display: flex; min-height: 245px; align-items: center; justify-content: space-between; overflow: hidden; padding: 38px 45px; border: 1px solid var(--border-strong); border-radius: 20px; background: linear-gradient(115deg, var(--surface), var(--accent-wash)); }
-.github-copy { position: relative; z-index: 1; max-width: 490px; }
-.github-copy .eyebrow { margin-bottom: 12px; }
-.github-copy h2 { margin-bottom: 9px; }
-.github-copy > p:not(.eyebrow) { margin-bottom: 19px; color: var(--muted); font-size: 12px; }
-.github-mark { position: absolute; right: 40px; color: var(--accent); font-size: 150px; opacity: .12; }
 .contact-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 80px; align-items: start; }
 .contact-grid .section-heading { margin-bottom: 0; }
 .contact-social { display: flex; align-items: center; gap: 13px; margin-top: 15px; padding: 13px; border: 1px solid var(--border); border-radius: var(--radius-small); background: var(--surface); }
@@ -317,7 +288,7 @@ h1 { max-width: 690px; margin-bottom: 15px; font-size: clamp(42px, 5.2vw, 67px);
 .contact-form label { display: block; margin: 14px 0 6px; color: var(--muted); font-size: 10px; font-weight: 800; }
 .contact-form input, .contact-form textarea { width: 100%; padding: 11px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text); font-size: 12px; transition: border-color .2s ease; }
 .contact-form textarea { min-height: 120px; resize: vertical; }
-.contact-form input:focus, .contact-form textarea:focus { border-color: var(--border-strong); outline: none; }
+.contact-form input:focus, .contact-form textarea:focus { border-color: var(--border-strong); }
 .form-submit { width: 100%; margin-top: 15px; cursor: pointer; }
 .form-submit:disabled { cursor: wait; opacity: .65; }
 .form-status { min-height: 20px; margin: 10px 0 0; color: var(--muted); font-size: 11px; }
@@ -366,18 +337,11 @@ h1 { max-width: 690px; margin-bottom: 15px; font-size: clamp(42px, 5.2vw, 67px);
   .section-heading { margin-bottom: 33px; }
   .about-grid, .journey-grid, .contact-grid { grid-template-columns: 1fr; gap: 30px; }
   .about-grid { gap: 22px; }
-  .interest-row { flex-direction: column; gap: 12px; margin-top: 28px; }
-  .interest-label { padding-top: 0; }
   .section-heading-row { display: block; }
   .section-heading-row .section-intro { margin-top: 12px; }
   .projects-grid { grid-template-columns: 1fr; }
   .project-card { min-height: 0; }
-  .tools-panel { gap: 16px; padding: 20px; }
   .journey-grid { gap: 32px; }
-  .cert-card { grid-template-columns: 45px 1fr; gap: 13px; padding: 20px; }
-  .credential-status { grid-column: 2; justify-self: start; margin-top: -5px; }
-  .github-card { min-height: 250px; padding: 28px 24px; }
-  .github-mark { right: 13px; font-size: 112px; }
   .contact-grid { gap: 27px; }
   .footer-inner { grid-template-columns: 1fr auto; gap: 13px; padding-block: 20px; }
   .footer-inner > p { grid-row: 2; }
@@ -393,7 +357,6 @@ h1 { max-width: 690px; margin-bottom: 15px; font-size: clamp(42px, 5.2vw, 67px);
   .hero-actions .button { flex: 1 1 100%; }
   .hero-visual { width: min(80%, 265px); }
   .skills-grid { grid-template-columns: 1fr; }
-  .tool-status-grid { grid-template-columns: 1fr; }
   .skill-card { min-height: auto; }
   .timeline-card { padding: 17px; }
   .timeline-meta { font-size: 8px; }
