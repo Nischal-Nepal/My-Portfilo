@@ -1,79 +1,63 @@
 # Nischal Nepal — Cybersecurity Portfolio
 
-A responsive, single-page portfolio built with semantic HTML, CSS, and vanilla JavaScript. The site uses Font Awesome and Google Fonts from their CDNs; it does not use a JavaScript or CSS framework.
+A responsive, single-page cybersecurity researcher portfolio built with semantic HTML, modern CSS, and vanilla JavaScript. Designed with a dark hacker-inspired aesthetic, authentic official technology logos stored locally, and zero build-step frameworks.
 
-## Project files
+## Project Structure
 
 ```text
-index.html
-style.css
-script.js
-My-Pic.png
-assets/
-  icons/
-    favicon.svg
-  resume.txt
+.
+├── .gitignore
+├── index.html
+├── README.md
+└── assets/
+    ├── css/
+    │   └── style.css
+    ├── js/
+    │   └── script.js
+    ├── images/
+    │   └── profile.png
+    ├── icons/
+    │   ├── favicon.svg
+    │   └── tools/          # Authentic SVG logos (Devicon, Simple Icons, Kali Linux Tools)
+    └── docs/
+        └── resume.txt
 ```
 
-## Run locally
+## Run Locally
 
-You can open `index.html` directly in a browser. For a local HTTP server, open PowerShell in the project folder and run:
+Open a terminal in the project folder and start a simple local HTTP server:
 
 ```powershell
 python -m http.server 8000
 ```
 
-Then visit <http://localhost:8000>. Press `Ctrl+C` in PowerShell to stop the server.
+Then visit <http://localhost:8000>. Press `Ctrl+C` to stop the server.
 
-## Personalize before publishing
+## Customization Checklist
 
-- Replace `My-Pic.png` with a profile image you are comfortable publishing. Update its `alt` text and the Open Graph image in `index.html` if you change the filename.
-- Edit `assets/resume.txt` with verified dates, institutions, course details, and project links. It is a plain-text CV download; replace it with a PDF and update the link in `index.html` if preferred.
-- Add the OSINT website's confirmed features, technology stack, repository URL, and live demo URL to its project card.
-- Add a repository URL to the keylogger study only if it is your verified project and its public content is safe. Keep it explicitly limited to authorized educational labs and defensive learning.
-- Add tools to Hands-on Experience or Currently Learning only when that status is accurate. The current tool list is presented as areas of interest, not a proficiency claim.
-- Add certificate details only when you can verify the official credential and date. The Deerwalk Institution cybersecurity course is listed as a completed course, not an additional certification.
-- Public social profiles are included. No phone number, home address, or email address is published.
+- **Profile photo:** Replace `assets/images/profile.png` with a new transparent or studio portrait if desired. Update `alt` text and Open Graph image URLs in `index.html` if you rename it.
+- **Resume / CV:** Update `assets/docs/resume.txt` with verified details or replace it with a PDF.
+- **Projects:** Add confirmed tech stacks, verified repository URLs, or live demo links to the project cards in `index.html` as you complete them. Keep authorized-lab disclaimers on educational security projects.
+- **Tools & skills:** Move tools between *Currently Learning*, *Explored in Labs*, and *Core Foundation* honestly as your hands-on experience grows.
 
-## Contact form setup (Formspree)
+## Contact Form Setup (Formspree)
 
-The form is intentionally not connected until you configure your own endpoint:
+The contact form stays safely disconnected until you configure your own Formspree endpoint:
 
-1. Create a form with [Formspree](https://formspree.io/) and complete its verification steps.
-2. Copy the HTTPS endpoint assigned to your form, such as `https://formspree.io/f/your-form-id`.
-3. In `index.html`, add the endpoint to the contact form's `data-endpoint` attribute:
+1. Create a form on [Formspree](https://formspree.io/).
+2. Copy the HTTPS endpoint URL (e.g., `https://formspree.io/f/your-form-id`).
+3. Add it to the `data-endpoint` attribute on `<form class="contact-form">` in `index.html`.
+4. Submit a test message to verify delivery.
 
-   ```html
-   <form class="contact-form" data-endpoint="https://formspree.io/f/your-form-id" data-reveal>
-   ```
+Never commit private API keys or secrets to a public repository.
 
-4. Submit a test message and verify it arrives through your Formspree account.
+## GitHub Pages Deployment
 
-The form posts the visitor's name, email, and message to that endpoint. Until configured, it explains that it is not connected and points visitors to LinkedIn. Never put private keys or secret tokens in this public repository.
+1. Push the repository to the `main` branch on GitHub.
+2. Go to **Settings → Pages**.
+3. Under **Build and deployment**, select **Deploy from a branch** → `main` / `/ (root)`.
+4. Save and verify the published site, navigation, theme toggle, project filters, tool logos, and mobile menu.
 
-## GitHub repository setup
+## Attribution & Icon Usage
 
-1. Create a new empty repository on GitHub (or use your existing portfolio repository).
-2. From this project folder, initialize Git if needed and add the remote:
-
-   ```powershell
-   git init
-   git add index.html style.css script.js README.md My-Pic.png assets
-   git commit -m "Build cybersecurity portfolio"
-   git branch -M main
-   git remote add origin https://github.com/Nischal-Nepal/REPOSITORY-NAME.git
-   git push -u origin main
-   ```
-
-3. Replace `REPOSITORY-NAME` with the actual repository name. If this folder is already connected to GitHub, verify the remote with `git remote -v` instead of adding another one.
-
-## GitHub Pages deployment
-
-1. Push the site files to the repository's `main` branch.
-2. On GitHub, open **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select `main` and the repository root (`/`), then save.
-5. Wait for the Pages deployment to finish and open the published URL shown in the Pages settings.
-6. Test navigation, theme persistence, filtering, image loading, CV download, social links, and the configured contact form on the deployed site.
-
-Google Fonts and Font Awesome require a network connection. The core page remains readable without the optional scroll animations; the contact form requires a configured Formspree endpoint to deliver messages.
+Technology and security-tool logos are authentic SVGs sourced from [Devicon](https://devicon.dev/), [Simple Icons](https://simpleicons.org/), and [Kali Linux Tools](https://www.kali.org/tools/). Logos are used solely to identify technologies, environments, and tools referenced in learning—no official affiliation, sponsorship, or certification is implied.

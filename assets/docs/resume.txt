@@ -1,0 +1,63 @@
+NISCHAL NEPAL
+Cybersecurity Learner | Aspiring Security Researcher
+Nepal
+
+PROFILE
+Nepal-based cybersecurity student and aspiring security researcher with a
+three-year Diploma in Computer Engineering. Currently taking an ongoing
+cybersecurity course at Deerwalk Institution while building practical skills
+in authorized lab environments across vulnerability research, web and network
+security, ethical hacking, bug bounty fundamentals, and OSINT.
+
+EDUCATION
+Diploma in Computer Engineering — 3 years, completed (2083 B.S.)
+Studied alongside Higher Secondary Education
+
+Higher Secondary Education (+2) — completed (2082 B.S.)
+Shree Rupa Nepali Pal Higher Secondary School
+
+Secondary Education (Grade 10) — completed
+Shree Sarwajanik Secondary School
+
+Cybersecurity Training — ongoing (in progress)
+Provider: Deerwalk Institution
+
+TECHNICAL SKILLS & TOOLS
+Programming & Scripting:
+- Python (intermediate — comfortable writing programs and scripts)
+- Rust (currently learning)
+- Bash / Shell scripting (currently learning)
+
+Operating Systems & Lab Environments:
+- Kali Linux, Parrot OS, Ubuntu, Windows (explored in labs)
+- Docker, VMware (lab virtualization and environments)
+- Metasploitable (vulnerable lab target)
+
+Networking & Analysis:
+- TCP/IP, DNS, DHCP, OSI model, network troubleshooting
+- Nmap, Wireshark (explored in practical learning)
+
+Web & Version Control (supporting web app security):
+- HTML5, CSS3, JavaScript, responsive web design, DOM manipulation
+- Git, GitHub
+
+Web App Security & Security Testing (currently learning / explored in labs):
+- Burp Suite, OWASP ZAP, Gobuster, SQLmap, Nikto
+- Metasploit Framework, John the Ripper, Maltego
+
+Areas of Interest & OSINT Research:
+- Recon-ng, OSRFramework, SpiderFoot, theHarvester, Netcraft
+- Vulnerability research, ethical hacking, bug bounty, security automation
+- Image metadata & digital research (ExifTool, Mapillary)
+
+PROJECTS
+OSINT-focused website — in development (not publicly deployed).
+Independently developed project for exploring OSINT concepts.
+
+Keylogger educational project — completed (authorized lab learning only).
+Demonstrated keylogging risks and defensive awareness in a controlled
+environment.
+
+PROFILES
+GitHub: https://github.com/Nischal-Nepal
+LinkedIn: https://www.linkedin.com/in/nischal-nepal-6b78b7354/
